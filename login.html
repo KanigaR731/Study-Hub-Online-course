@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=., initial-scale=1.0" />
+    <title>StudyHub</title>
+    <link rel="stylesheet" href="login.css" />
+    <link rel="icon" href="studyhub logo.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div
+      style="position: relative; top: 15px; left: 355px"
+      class="navbar-menu-toggle"
+      onclick="showNavbar()"
+    >
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- Side Navbar -->
+    <div class="side-navbar">
+      <p style="text-align: right" onclick="closeNavbar()">
+        <i class="fa-solid fa-xmark"></i>
+      </p>
+
+      <div class="side-navbar-links">
+        <p class="side-navbar-link"><a href="index.html">Home</a></p>
+        <p class="side-navbar-link"><a href="courses.html">Courses</a></p>
+        <p class="side-navbar-link"><a href="about.html">About</a></p>
+        <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <!--  Navbar Section
+    <img src="../MAIN PROJECT/image/graduvation cap.jpeg" alt=""> 
+    <div id="Main-Navbar">
+      <h2 style="color: rgb(17, 132, 199)">StudyHub</h2>
+      <ul type="none" class="Ul-Tag-Navbar">
+        <li>Home</li>
+        <li>Courses</li>
+        <li>Dashboard</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+      <div id="Btn-Navbar">
+        <button class="navbar-button1">Login</button>
+        <button class="navbar-button2">Sign Up</button>
+      </div>
+    </div> -->
+
+    <!-- login page content --->
+
+    <!---- login page Form  -->
+    <div class="login-page-form">
+      <div id="login-page-form-heading">
+        <h1>Login To Your Account</h1>
+        <p>Welcome Back! Please Login To Continue</p>
+      </div>
+      <form class="loginform">
+        <br />
+        <br />
+        <label for="">Email Address</label>
+        <br />
+        <input
+          id="email"
+          type="email"
+          placeholder="Enter Your Email"
+        />
+        <br />
+        <br />
+        <label for="">Password</label>
+        <br />
+        <input
+          id="password"
+          type="password"
+          placeholder="Enter Your Password"
+        />
+        <br />
+        <br />
+        <button id="button" style="color: white" class="login">Login</button>
+        <p id="message"></p>
+      </form>
+      <br />
+      <div id="login-foot-content">
+        <p style="display: inline">Don't Have An Account?</p>
+        <a href="./signup.html">Sign Up</a>
+      </div>
+    </div>
+    <!-- 
+    footer section 
+
+    <div id="home-page-footer-section">
+      <p>@ 2024 StudyHub As Rights Reserved.</p>
+      <div id="icons">
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+    </div> -->
+
+    <script>
+      
+      var form = document.querySelector(".loginform");
+      var message = document.getElementById("message");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        var email = document.getElementById("email").value.trim();
+        var password = document.getElementById("password").value.trim();
+
+        if (email === "" || password === "") {
+          message.textContent = "Please fill your details";
+          message.style.color = "red";
+          return;
+        }
+
+        alert("Login Successful! Welcome Back 💖");
+        location.reload();
+        window.location.href="index.html"
+      });
+
+      //side navbar
+      var sidenav = document.querySelector(".side-navbar");
+
+      function showNavbar() {
+        sidenav.style.left = "0";
+      }
+
+      function closeNavbar() {
+        sidenav.style.left = "-60%";
+      }
+    </script>
+  </body>
+</html>

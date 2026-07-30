@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=., initial-scale=1.0" />
+    <title>StudyHub</title>
+    <link rel="icon" href="studyhub logo.png">
+    <link rel="stylesheet" href="course-details-responsive-design.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .cda{
+      color:black;
+      text-decoration: none;
+    }
+    .cda:hover{
+      color:red;
+      text-decoration:underline;
+    }
+    
+   </style>
+  </head>
+<body>
+    <!-- Navbar Section -->
+    <div id="Main-Navbar">
+      <h2 style="color: rgb(17, 132, 199) ;">&#127760;StudyHub</h2>
+      <ul type="none" class="Ul-Tag-Navbar">
+       <a href="index.html"><li>Home</li></a>
+        <a href="courses.html"><li>Courses</li></a>
+        <!-- <a href="dashboard.html"><li>Dashboard</li></a> -->
+        <a href="about.html"><li>About</li></a>
+        <a href="contact.html"><li>Contact</li></a>
+      </ul>
+      <div id="Btn-Navbar">
+        <button class="navbar-button1">Login</button>
+        <button class="navbar-button2">Sign Up</button>
+      </div>
+
+      <div class="navbar-menu-toggle" onclick="showNavbar()">
+          <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+
+
+    <!-- Side Navbar -->
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closeNavbar()">
+          <i class="fa-solid fa-xmark"></i>
+        </p>
+
+        <div class="side-navbar-links">
+        <p class=" side-navbar-link"><a href="index.html">Home</a></p>
+        <p class=" side-navbar-link"> <a href="courses.html">Courses</a></p>
+        <p class=" side-navbar-link"><a href="about.html">About</a></p>
+        <p class=" side-navbar-link"><a href="contact.html">Contact</a></p>
+        <p class=" side-navbar-link"><a href="signup.html">Signup</a></p>
+        <p class=" side-navbar-link"><a href="login.html">Login</a></p>
+      </div>
+      </div>
+
+    <!-- course details page  -->
+     <div id="course-details-page">
+     <div class="course-details-info">
+      <div>
+      <p><a class="cda" href="./index.html">Home</a></p> / <p><a class="cda" href="./courses.html">Course</a></p> / <p>Responsive Design</p>
+      </div>
+     </div>
+
+     <div class="course-details">
+      <img src="./responsive.jpeg" alt="">
+      <div id="js-course-details">
+        <div id="js-course-details-title">
+        <h2>Responsive <span id="spanh2">Design</span></h2>
+        <h4><span>4.9 &#9733 &#9733 &#9733 &#9733 &star; </span> (330 Reviews)</h4>
+        </div>
+         
+        <br>
+        <div id="js-course-details-intro">
+       <p>
+          Learn complete Web Develop<span>m</span>e<span>nt</span>
+          <span>from basics to advanced</span><br>
+
+          Build responsive websites using
+          <span>HTML, CSS, JavaScript</span><br>
+
+          and <span>modern</span> frontend technologies.
+        </p>
+
+          </div>
+
+          <br>
+           <div id="js-course-details-info">
+
+        <pre><p>👨‍💻 Instructor: David Williams</p></pre>
+
+        <pre><p>🕒 Duration:   8 Weeks</p></pre>
+
+        <pre><p>📚 Lessons:    45</p></pre>
+
+        <pre><p>✍ Level:      Beginner</p></pre>
+
+        <pre><p>  ₹ Price:      ₹1499</p></pre>
+
+      </div>
+
+         <br>
+        <div id="js-course-details-btn">
+        <button class="js-course-details-btn1" id="enroll-btn">Enroll Now</button>
+        <button class="js-course-details-btn2" id="back-to-course-btn">Back To Courses</button>
+        </div>
+      </div>
+
+      <!-- course details page learning part -->
+       <div id="course-details-page-learning-part">
+             <div id="course-details-learning-page">
+
+        <h2>What You'll Learn.</h2>
+
+        <p><span>&check;</span> HTML5 Fundamentals</p>
+
+        <p><span>&check;</span> CSS3 Styling</p>
+
+        <p><span>&check;</span> Responsive Design</p>
+
+      </div>
+
+       <div id="course-details-learning-page1">
+
+        <p><span>&check;</span> JavaScript Basics</p>
+
+        <p><span>&check;</span> DOM Manipulation</p>
+
+        <p><span>&check;</span> API Integration</p>
+
+      </div>
+       <div id="course-details-learning-page2">
+
+        <p><span>&check;</span> Git & GitHub</p>
+
+        <p><span>&check;</span> Real Time Projects</p>
+
+      </div>
+       </div>
+     </div>
+     </div>
+
+
+
+
+<!-- footer section -->
+
+   <div id="home-page-footer-section">
+      <p>@ 2024 StudyHub As Rights Reserved.</p>
+      <div id="icons">
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-instagram"></i>
+       <i class="fa-brands fa-linkedin"></i>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html> 
+</body>
+</html>

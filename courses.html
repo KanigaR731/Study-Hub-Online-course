@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub</title>
+    <link rel="stylesheet" href="courses.css" />
+    <link rel="icon" href="studyhub logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+   <!-- Navbar Section -->
+    <div id="Main-Navbar">
+      <h2 style="color: rgb(17, 132, 199) ;">&#127760;StudyHub</h2>
+      <ul type="none" class="Ul-Tag-Navbar">
+     <a href="index.html"><li>Home</li></a>
+        <a href="courses.html"><li>Courses</li></a>
+        <!-- <a href="dashboard.html"><li>Dashboard</li></a> -->
+        <a href="about.html"><li>About</li></a>
+        <a href="contact.html"><li>Contact</li></a>
+      </ul>
+      <div id="Btn-Navbar">
+        <button class="navbar-button1">Login</button>
+        <button class="navbar-button2">Sign Up</button>
+      </div>
+
+      <div class="navbar-menu-toggle" onclick="showNavbar()">
+          <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+
+    <!-- Side Navbar -->
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closeNavbar()">
+          <i class="fa-solid fa-xmark"></i>
+        </p>
+
+        <div class="side-navbar-links">
+        <p class=" side-navbar-link"><a href="index.html">Home</a></p>
+        <p class=" side-navbar-link"> <a href="courses.html">Courses</a></p>
+        <p class=" side-navbar-link"><a href="about.html">About</a></p>
+        <p class=" side-navbar-link"><a href="contact.html">Contact</a></p>
+        <p class=" side-navbar-link"><a href="signup.html">Signup</a></p>
+        <p class=" side-navbar-link"><a href="login.html">Login</a></p>
+      </div>
+      </div>
+
+<!-- courses page -->
+ <div id="courses-page">
+ <div id="courses-page-container">
+  <div class="courses-page-content">
+      <h2>All Courses</h2>
+      <p>Browse Our Top Courses & Enhance Your Skills.</p>
+  </div>
+  <div class="courses-page-search-boxes">
+     <input type="text" id="Search" placeholder="Search Courses......">
+     <div>
+    <select id="categorySelect" class="course-page-select1">
+
+<option value="all">All Categories</option>
+<option value="HTML">HTML</option>
+<option value="CSS">CSS</option>
+<option value="JavaScript">JavaScript</option>
+<option value="React JS">React JS</option>
+<option value="Bootstrap 5">Bootstrap 5</option>
+<option value="Node JS">Node JS</option>
+<option value="UI/UX Basics">UI/UX Basics</option>
+
+</select>
+     <select id="sortSelect" class="course-page-select1">
+
+<option value="default">Sort: Popular</option>
+<option value="all">All Courses</option>
+<option value="popular">Most Popular</option>
+<option value="trending">Trending</option>
+<option value="rated">Best Rated</option>
+<option value="new">New Courses</option>
+<option value="beginner">Beginner Friendly</option>
+<option value="free">Free Courses</option>
+
+</select>
+     </div>
+  </div>
+<div id="coursebox">
+
+  
+  <div class="courses-page-coursebox1">
+       <div id="coursebox1" class="course-card" data-category="HTML"  data-popular="120" data-level="Beginner" data-type="New">
+        <img src="./html.jpeg" alt="">
+        <h3>HTML & CSS</h3>
+        <p>Beginner <br>Learn The Basics Of Web <br>
+        Development.</p>
+        <h4><span  style="color: gold;">4.6 &#9733</span> (120)</h4>
+        <button id="html-css-btn">View Details</button>
+       </div>
+
+      <div id="coursebox2" class="course-card" data-category="JavaScript" data-popular="150" data-level="Intermediate" data-type="Popular">
+        <img src="./js.jpeg" alt="">
+        <h3>JavaScript</h3>
+        <p>Intermediate <br>
+        Master JavaScript And Build <br>
+       Interactive Websites.</p>
+        <h4> <span  style="color: gold;">4.7 &#9733 </span>(150)</h4>
+        <button class="js-btn">View Details</button>
+       </div>
+
+       <div id="coursebox3" class="course-card" data-category="React JS"data-popular="95" data-level="Advanced" data-type="Trending">
+        <img src="./react.jpeg" alt="">
+        <h3>React JS</h3>
+        <p>Advanced <br>
+        Build Modern And Dynamic <br>
+        Web Applications.</p>
+        <h4> <span  style="color: gold;">4.8 &#9733</span> (95)</h4>
+        <button id="react-js-btn">View Details</button>
+       </div>
+  </div>
+   <div class="courses-page-coursebox2">
+  <div id="coursebox4" class="course-card" data-category="Bootstrap 5" data-popular="80" data-level="Beginner" data-type="New">
+        <img src="./bootsrap.jpeg" alt="">
+        <h3>Bootstrap 5</h3>
+        <p>Beginner <br>
+        Build Responsive Websites <br>
+      Faster With Bootstrap.</p>
+        <h4><span  style="color: gold;">4.5 &#9733</span> (80)</h4>
+        <button class="bootsrap-btn">View Details</button>
+       </div>
+
+       <div id="coursebox5" class="course-card" data-category="Node JS" data-popular="70" data-level="Advanced" data-type="Popular">
+        <img src="./nodejs.jpeg" alt="">
+        <h3>Node JS</h3>
+        <p>Advanced <br>
+        Learn Backend Development <br>
+        With Node JS.</p>
+        <h4><span  style="color: gold;">4.6 &#9733</span> (70)</h4>
+        <button id="node-js-btn">View Details</button>
+       </div  >
+
+     <div id="coursebox6" class="course-card" data-category="UI/UX Basics" data-popular="60" data-level="Beginner" data-type="Trending">
+        <img src="./uiux.jpeg" alt="">
+        <h3>UI/UX Design</h3>
+        <p>Beginner <br>
+        Learn UI/UX Design Principles <br>
+       And Tools.</p>
+        <h4><span style="color: gold;">4.4 &#9733</span> (60)</h4>
+        <button id="uiux-btn">View Details</button>
+       </div>
+  </div>
+</div>
+ </div>
+ </div>
+
+ <!-- footer section -->
+
+    <div id="home-page-footer-section">
+      <p>@ 2024 StudyHub As Rights Reserved.</p>
+      <div id="icons">
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-instagram"></i>
+       <i class="fa-brands fa-linkedin"></i>
+      </div>
+    </div>
+
+
+      <!-- Script Tag -->
+     <script src="./courses.js" defer></script>
+</body>
+</html>

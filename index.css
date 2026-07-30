@@ -1,0 +1,348 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+html,body{
+    width: 100%;
+    overflow-x: hidden;
+}
+.navbar-menu-toggle{
+    display: none ;
+}
+
+/* Side Navbar */
+.side-navbar{
+    background-color:#1D232C;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top:0;
+    left: -60%;
+    padding: 20px;
+    color: white;
+    transition: 2s;
+    position: absolute;
+    z-index: 3;
+}
+
+.side-navbar-link{
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.side-navbar-links a{
+    text-decoration: none;
+    color: white;
+}
+
+.side-navbar-links a:hover{
+    text-decoration: underline;
+    color:lightseagreen ;
+}
+
+/* navbar */
+#Main-Navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  box-shadow: 5px 0px 6px 0px gainsboro;
+  background-color: white;
+  color: black;
+  position: sticky;
+}
+
+.Ul-Tag-Navbar {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 120px;
+  position: relative;
+  top: 10px;
+}
+.Ul-Tag-Navbar > a {
+  color: black;
+  text-decoration: none;
+}
+.Ul-Tag-Navbar > a:hover {
+  cursor: pointer;
+  color: rgb(17, 132, 199);
+}
+
+/* home page conntent */
+.sub-container1 {
+  width: 50%;
+  height: 250px;
+  /* text-align: left; */
+  position: relative;
+  top: 50px;
+  left: 125px;
+  line-height: 1.5;
+}
+#home-page-main-container {
+  width: 100%;
+  height: 325px;
+  background-color: rgb(247, 247, 248);
+  z-index: 1;
+}
+#home-page-main-container > div > h1 + br + p {
+  text-transform: capitalize;
+  word-spacing: 3.5px;
+  line-height: 1.5;
+}
+
+/* home page course container */
+#home-page-course-container {
+  display: flex;
+  line-height: 1.5;
+  justify-content: space-evenly;
+}
+
+#home-page-course-container > div > img {
+  height: 60px;
+  width: 60px;
+}
+.course1 {
+  height: 250px;
+  width: 250px;
+  background-color: white;
+  padding: 30px;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+}
+.course2 {
+  height: 250px;
+  width: 250px;
+  background-color: white;
+  padding: 30px;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+}
+.course3 {
+  height: 250px;
+  width: 250px;
+  background-color: white;
+  padding: 30px;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+}
+
+/* footer section */
+#home-page-footer-section {
+  text-align: center;
+  height: 50px;
+  width: 100%;
+  position: relative;
+  top: 30px;
+  background-color: rgb(1, 1, 34);
+  /* display: fixed; */
+}
+#home-page-footer-section > p {
+  position: relative;
+  top: 15px;
+  color: white;
+}
+#icons {
+  color: white;
+  position: relative;
+  left: 1150px;
+  display: flex;
+  column-gap: 30px;
+}
+
+/* navbar button */
+#Btn-Navbar {
+  display: flex;
+  column-gap: 20px;
+}
+.navbar-button1 {
+  height: 35px;
+  width: 70px;
+  color: rgb(17, 132, 199);
+  padding: 5px;
+  border-radius: 7px;
+  border: solid 2px rgb(17, 132, 199);
+  background-color: white;
+}
+.navbar-button2 {
+  height: 35px;
+  width: 90px;
+  padding: 5px;
+  color: white;
+  outline: none;
+  border: none;
+  border-radius: 7px;
+  background-color: rgb(17, 132, 199);
+}
+
+/* subcontainer image */
+.sub-container2 > img {
+  height: 300px;
+  width: 300px;
+  position: relative;
+  left: 800px;
+  bottom: 225px;
+  z-index: 2;
+}
+.sub-container1>pre{
+  font-size: larger;
+  font-family:  monospace;
+  font-weight:540;
+   line-height: 1.7;
+}
+.sub-container1 > button {
+  height: 35px;
+  width: 125px;
+  color: white;
+  padding: 5px;
+  outline: none;
+  border: none;
+  border-radius: 7px;
+  background-color: rgb(17, 132, 199);
+}
+
+#sp{
+  display: none;
+}
+#home-page-course-container > div > a {
+  color: rgb(17, 132, 199);
+  text-decoration: none;
+}
+
+/*  Media Query  */
+@media screen and (max-width: 390px) {
+   .navbar-menu-toggle{
+     display: block !important;
+   }
+  #Main-Navbar {
+  /* padding: 30px; */
+  box-shadow: 5px 0px 6px 0px gainsboro;
+  background-color: white;
+  position: sticky;
+  height: 80px;
+}
+.course1{
+  animation-name: course1;
+  animation-duration: 2s;
+  animation-timing-function: ease-in;
+}
+@keyframes course1 {
+  from{
+    opacity: 0;
+    transform: translateY(40px);
+   
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+     
+  }
+}
+.course2{
+  animation-name: course2;
+  animation-duration: 4s;
+  animation-timing-function: ease-out;
+}
+@keyframes course2 {
+  from{
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.course3{
+  animation-name: course3;
+  animation-duration: 6s;
+  animation-timing-function: ease-in-out;
+}
+@keyframes course3 {
+  from{
+    opacity: 0;
+     transform: translateY(40px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sub-container2 > img {
+  height: 240px;
+  width: 195px;
+  position: relative;
+  left: 201px;
+  bottom: 166px;
+ z-index: 1;
+}
+  #Main-Navbar > h2 {
+    position: relative;
+    right: 20px;
+    top: 0px;
+   
+  }
+  #Main-Navbar > ul {
+    display: none;
+  }
+  #Btn-Navbar {
+    display: none;
+  }
+   .sub-container1 {
+  width: 50%;
+  height: 250px;
+  position: relative;
+  top: 20px;
+  left: 20px;
+  line-height: 1.3;
+}
+.sub-container1>pre{
+  line-height: 1.7;
+  position: relative;
+   z-index: 2;
+}
+
+.course1 {
+  height: 240px;
+  width: 220px;
+  background-color: white;
+  padding: 20px;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+  position: relative;
+  top: 0px;
+  
+}
+.course2 {
+    height: 240px;
+  width: 220px;
+  background-color: white;
+  padding: 20px;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+  position: relative;
+  top: 20px;
+
+}
+.course3 {
+    height: 240px;
+  width: 220px;
+  background-color: white;
+  padding: 20px;
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+  position: relative;
+  top: 40px;
+
+}
+#home-page-footer-section{
+  display: none;
+}
+#home-page-course-container {
+  display:grid;
+  line-height: 1.5;
+  justify-content:space-evenly;
+}
+
+}
